@@ -1,0 +1,107 @@
+{
+  "id": "restaurant.casual",
+  "name": "Restaurant / Casual Dining",
+  "tagline": "Appetitanregend, lokal, einladend",
+  "description": "Lokale Restaurants, Cafés, Bistros. Ziel ist: Hunger wecken + Reservierung / Wegbeschreibung liefern. Kein SaaS-Polishing, keine Stock-Fotografie. Echte Speisenbilder, klare Öffnungszeiten, mobile-first (60%+ Traffic).",
+  "signals": {
+    "keywords": [
+      "Speisekarte", "Reservierung", "Mittagstisch", "Öffnungszeiten", "Tagesgericht",
+      "regional", "saisonal", "hausgemacht", "Küche", "Bar",
+      "menu", "reservation", "opening-hours", "daily-special", "locally-sourced",
+      "seasonal", "homemade", "kitchen", "dining"
+    ],
+    "industryKeywords": ["Restaurant", "Café", "Bistro", "Trattoria", "Brasserie", "Gastro", "Pizzeria", "Coffee Shop"],
+    "audienceIndicators": ["lokaler Gast", "Familie", "Pärchen-Dinner", "Mittagspausen-Gast", "Stammkunde"],
+    "visualCues": ["food photography overhead", "warm color palette", "handwritten accents", "menu cards", "location map", "reservation widget"]
+  },
+  "visualRules": {
+    "colorPalette": {
+      "primaryRole": "warmth",
+      "primaryHueRange": ["warm-neutral", "earth", "amber", "orange", "red", "emerald"],
+      "forbiddenHues": ["neon", "cyan", "electric-blue", "cool-neutral"],
+      "maxVibrantColors": 2,
+      "contrastMinimum": "AA",
+      "paletteStrategy": "earth-tones"
+    },
+    "typography": {
+      "maxFontFamilies": 2,
+      "headingStyle": ["serif", "display", "slab-serif"],
+      "headingWeight": "bold",
+      "bodyStyle": ["sans-serif", "serif", "humanist"],
+      "recommendedFonts": ["Playfair Display", "DM Serif Display", "Lora", "Nunito", "Frank Ruhl Libre"],
+      "forbiddenStyles": ["mono", "geometric"]
+    },
+    "spacing": {
+      "scale": 8,
+      "sectionGapMin": 64,
+      "sectionGapMax": 120,
+      "containerMaxWidth": 1200,
+      "density": "balanced"
+    },
+    "imagery": {
+      "style": "authentische Food-Fotografie (natürliches Licht, Overhead oder 45°), Innenraum-Shots mit Atmosphäre, Team/Küche",
+      "forbidden": ["stock-food-photos", "clip-art-cutlery", "cartoon-mascots", "generic-restaurant-stock"]
+    },
+    "radius": { "base": 8, "large": 20, "pill": 999 },
+    "elevation": "subtle-shadows"
+  },
+  "layoutRules": {
+    "requiredSections": ["hero", "menu-preview", "reservation-cta", "location-hours", "footer-with-contact"],
+    "optionalSections": ["about-story", "events-private-dining", "gallery", "press-reviews", "newsletter"],
+    "sectionOrder": "hero > menu-preview > reservation-cta > about-story > gallery > location-hours > press > footer",
+    "heroVariant": "story-scroll",
+    "pricingVariant": "menu-grid",
+    "socialProofPosition": "below-hero"
+  },
+  "contentRules": {
+    "headlineMaxChars": 60,
+    "headlineStyle": "direct",
+    "headlineRules": [
+      "Konkreter Appeal ('Italienische Küche, wie sie sein soll')",
+      "Orts-/Regionsbezug wenn sinnvoll",
+      "Keine englischen Headlines bei deutscher Zielgruppe",
+      "Keine Superlative ohne Grund"
+    ],
+    "subheadlineMaxChars": 140,
+    "ctaRules": {
+      "primaryPattern": "Direkte Aktion ('Tisch reservieren', 'Karte ansehen', 'Anfahrt')",
+      "forbiddenPhrases": ["Learn More", "Discover More", "Click Here"],
+      "allowMultiple": true,
+      "secondaryAllowed": true
+    },
+    "tonalityRules": [
+      "warm", "einladend", "persönlich", "regional-verankert",
+      "keine-sales-pressure", "authentisch", "keine-agency-copy"
+    ]
+  },
+  "trustElements": {
+    "required": ["oeffnungszeiten-prominent", "standort-mit-karte", "telefon-oder-reservierungs-system"],
+    "recommended": ["google-bewertungen-snippet", "presse-zitate", "team-mit-chef-portrait", "instagram-feed"]
+  },
+  "componentWhitelist": [
+    "HeroAurora",
+    "BentoGridAnimated",
+    "MarqueeTrust",
+    "FAQAccordion",
+    "ContactTerminal",
+    "FooterPremium"
+  ],
+  "forbiddenPatterns": [
+    "corporate-stock-photos",
+    "neon-CTAs",
+    "multi-column-novel-text",
+    "enterprise-feature-grids",
+    "pricing-tiers",
+    "chatbot-popups"
+  ],
+  "qualityBar": {
+    "accessibilityMin": "AA",
+    "copyReadabilityTarget": "grade-8",
+    "loadPerformanceTarget": "LCP < 2.5s (mobile-first)"
+  },
+  "strictness": {
+    "colors": "moderate",
+    "typography": "moderate",
+    "layout": "strict"
+  }
+}
