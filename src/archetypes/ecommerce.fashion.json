@@ -1,0 +1,105 @@
+{
+  "id": "ecommerce.fashion",
+  "name": "Fashion / Premium E-Commerce",
+  "tagline": "Editorial, begehrlich, großzügig",
+  "description": "Mode- und Lifestyle-Marken mit visuellem Primat. Product-Fotografie trägt die Seite, Text ist zurückhaltend. Design strahlt Wertigkeit durch Whitespace und fotografische Qualität aus, nicht durch Animationen.",
+  "signals": {
+    "keywords": [
+      "collection", "atelier", "couture", "handcrafted", "seasonal",
+      "lookbook", "editorial", "bespoke", "curated", "signature",
+      "silhouette", "fabric", "artisan", "boutique", "capsule"
+    ],
+    "industryKeywords": ["Fashion", "Apparel", "Luxury Goods", "Lifestyle", "Jewelry", "Accessories", "Ready-to-Wear"],
+    "audienceIndicators": ["Endkunde B2C", "Fashion-Enthusiast", "Luxus-Shopper", "Style-bewusst", "Affluent Consumer"],
+    "visualCues": ["full-bleed photography", "serif wordmarks", "black-and-white dominance", "lots of whitespace", "minimal UI chrome", "oversized imagery"]
+  },
+  "visualRules": {
+    "colorPalette": {
+      "primaryRole": "luxury",
+      "primaryHueRange": ["black", "warm-neutral", "earth", "gold", "rose"],
+      "forbiddenHues": ["neon", "lime", "cyan", "electric-blue"],
+      "maxVibrantColors": 0,
+      "contrastMinimum": "AA",
+      "paletteStrategy": "high-contrast-bw"
+    },
+    "typography": {
+      "maxFontFamilies": 2,
+      "headingStyle": ["serif", "display"],
+      "headingWeight": "regular",
+      "bodyStyle": ["sans-serif", "serif"],
+      "recommendedFonts": ["Playfair Display", "Canela", "Cormorant Garamond", "Editorial New", "Marcellus"],
+      "forbiddenStyles": ["slab-serif", "handwritten", "geometric"]
+    },
+    "spacing": {
+      "scale": 8,
+      "sectionGapMin": 120,
+      "sectionGapMax": 240,
+      "containerMaxWidth": 1440,
+      "density": "spacious"
+    },
+    "imagery": {
+      "style": "editorial-grade Produktfotografie, Model-Shots in natürlichem Licht, Lifestyle-Kontexte, viel Luft um das Motiv",
+      "forbidden": ["stock-photos", "flat-illustrations", "emoji", "3d-renders-unless-product"]
+    },
+    "radius": { "base": 0, "large": 2, "pill": 999 },
+    "elevation": "flat"
+  },
+  "layoutRules": {
+    "requiredSections": ["hero", "featured-products", "collection-story", "newsletter", "footer"],
+    "optionalSections": ["lookbook", "press", "campaign-film", "journal", "store-locator"],
+    "sectionOrder": "hero > featured-products > collection-story > lookbook > press > newsletter > footer",
+    "heroVariant": "full-bleed-image",
+    "pricingVariant": "product-cards",
+    "socialProofPosition": "dedicated-section"
+  },
+  "contentRules": {
+    "headlineMaxChars": 40,
+    "headlineStyle": "poetic",
+    "headlineRules": [
+      "Maximal knapp — ein Motiv, ein Satz",
+      "Kein Marketing-Jargon",
+      "Evokativ statt deskriptiv",
+      "Keine Fragezeichen, keine Ausrufezeichen"
+    ],
+    "subheadlineMaxChars": 100,
+    "ctaRules": {
+      "primaryPattern": "Einzelnes Verb ('Shop', 'Discover', 'Explore') oder Produktname",
+      "forbiddenPhrases": ["Buy Now", "Click Here", "Order Today", "Best Deal"],
+      "allowMultiple": false,
+      "secondaryAllowed": false
+    },
+    "tonalityRules": [
+      "restrained", "evocative", "sensorial", "understated",
+      "no-superlatives", "timeless-not-trendy"
+    ]
+  },
+  "trustElements": {
+    "required": ["press-mentions", "shipping-returns-info"],
+    "recommended": ["press-quotes-logos", "sustainability-badges", "craft-provenance-story"]
+  },
+  "componentWhitelist": [
+    "HeroAurora",
+    "MarqueeTrust",
+    "BentoGridAnimated",
+    "FooterPremium"
+  ],
+  "forbiddenPatterns": [
+    "countdown-timers",
+    "aggressive-popups",
+    "multiple-CTAs-in-hero",
+    "neon-sale-badges",
+    "chatbot-bubbles",
+    "gradient-text",
+    "cluttered-grids"
+  ],
+  "qualityBar": {
+    "accessibilityMin": "AA",
+    "copyReadabilityTarget": "grade-8",
+    "loadPerformanceTarget": "LCP < 3.0s (image-heavy)"
+  },
+  "strictness": {
+    "colors": "strict",
+    "typography": "strict",
+    "layout": "strict"
+  }
+}
