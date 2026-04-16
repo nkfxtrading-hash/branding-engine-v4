@@ -1,0 +1,107 @@
+{
+  "id": "saas.enterprise",
+  "name": "Enterprise SaaS",
+  "tagline": "Vertrauen, Skalierbarkeit, B2B-Seriosität",
+  "description": "B2B-Softwareplattformen mit langer Sales-Cycle. Entscheider sind Technik- oder Operations-Leader. Designentscheidungen priorisieren Glaubwürdigkeit, Klarheit und Informationsdichte über visuelle Effekthascherei.",
+  "signals": {
+    "keywords": [
+      "enterprise", "platform", "API", "integration", "workflow", "automation",
+      "SLA", "SOC2", "compliance", "scalable", "deployment", "observability",
+      "uptime", "SSO", "RBAC", "audit-trail", "orchestration", "multi-tenant"
+    ],
+    "industryKeywords": ["SaaS", "B2B Software", "DevOps", "Cloud Infrastructure", "Data Platform", "DevTool"],
+    "audienceIndicators": ["CTO", "VP Engineering", "DevOps", "Platform Team", "IT-Leader", "Enterprise Buyer"],
+    "visualCues": ["dashboard screenshots", "code snippets", "architecture diagrams", "dark navy", "graph visualizations", "geometric shapes"]
+  },
+  "visualRules": {
+    "colorPalette": {
+      "primaryRole": "trust",
+      "primaryHueRange": ["blue", "navy", "indigo", "slate", "cyan"],
+      "forbiddenHues": ["neon", "pastel", "pink", "rose", "warm-neutral"],
+      "maxVibrantColors": 1,
+      "contrastMinimum": "AA",
+      "paletteStrategy": "monochromatic-with-accent"
+    },
+    "typography": {
+      "maxFontFamilies": 2,
+      "headingStyle": ["sans-serif", "geometric", "humanist"],
+      "headingWeight": "semibold",
+      "bodyStyle": ["sans-serif", "humanist"],
+      "recommendedFonts": ["Inter", "IBM Plex Sans", "Geist", "Söhne", "Manrope"],
+      "forbiddenStyles": ["script", "display", "handwritten", "serif"]
+    },
+    "spacing": {
+      "scale": 8,
+      "sectionGapMin": 96,
+      "sectionGapMax": 160,
+      "containerMaxWidth": 1280,
+      "density": "generous"
+    },
+    "imagery": {
+      "style": "product-screenshots mit realen UI-Details, abstrakte Tech-Gradienten, Architektur-Diagramme, Datenvisualisierungen",
+      "forbidden": ["stock-photos-of-people-shaking-hands", "generic-business-handshake", "emoji-laden-illustrations", "cartoonish-characters"]
+    },
+    "radius": { "base": 6, "large": 12, "pill": 999 },
+    "elevation": "subtle-shadows"
+  },
+  "layoutRules": {
+    "requiredSections": ["hero", "social-proof", "features", "integrations", "pricing", "cta-final"],
+    "optionalSections": ["testimonials", "case-studies", "security", "changelog", "faq", "comparison"],
+    "sectionOrder": "hero > social-proof > features > integrations > testimonials > pricing > faq > cta-final > footer",
+    "heroVariant": "split-text-screenshot",
+    "pricingVariant": "3-tier-comparison-table",
+    "socialProofPosition": "above-fold"
+  },
+  "contentRules": {
+    "headlineMaxChars": 70,
+    "headlineStyle": "value-proposition",
+    "headlineRules": [
+      "Beginnt mit aktivem Verb ODER konkreter Zahl",
+      "Nutzen VOR Feature (Outcome-first)",
+      "Kein Jargon ohne Kontext",
+      "Keine Superlative ohne Beleg"
+    ],
+    "subheadlineMaxChars": 160,
+    "ctaRules": {
+      "primaryPattern": "Verb + spezifischer Nutzen (z.B. 'Start free trial', 'Book a demo')",
+      "forbiddenPhrases": ["Learn More", "Click Here", "Submit", "Sign Up"],
+      "allowMultiple": true,
+      "secondaryAllowed": true
+    },
+    "tonalityRules": [
+      "precise", "confident", "no-hyperbole", "data-driven",
+      "benefits-over-features", "no-exclamation-marks"
+    ]
+  },
+  "trustElements": {
+    "required": ["customer-logos-above-fold", "security-compliance-badges"],
+    "recommended": ["testimonials-with-role-and-company", "uptime-metrics", "case-study-links", "investor-or-media-logos"]
+  },
+  "componentWhitelist": [
+    "HeroAurora",
+    "MarqueeTrust",
+    "PricingAnimated",
+    "FAQAccordion",
+    "BentoGridAnimated",
+    "FooterPremium",
+    "ContactTerminal"
+  ],
+  "forbiddenPatterns": [
+    "neon-gradients-on-CTAs",
+    "emoji-in-headlines",
+    "handwritten-fonts-anywhere",
+    "pastel-backgrounds",
+    "rounded-everything",
+    "cartoonish-illustrations"
+  ],
+  "qualityBar": {
+    "accessibilityMin": "AA",
+    "copyReadabilityTarget": "grade-10",
+    "loadPerformanceTarget": "LCP < 2.5s"
+  },
+  "strictness": {
+    "colors": "strict",
+    "typography": "strict",
+    "layout": "moderate"
+  }
+}
