@@ -1,0 +1,112 @@
+{
+  "id": "legal.corporate",
+  "name": "Legal / Corporate Services",
+  "tagline": "Gravitas, Kompetenz, Diskretion",
+  "description": "Anwaltskanzleien, Steuerberater, Wirtschaftsprüfer, Unternehmensberatungen. Zielgruppe erwartet konservative Seriosität. Design kommuniziert durch ZURÜCKHALTUNG: dunkle Farbpalette, serifen oder editorial sans, viel Whitespace, keine Animationen im Hero. Konvertiert durch Autorität, nicht durch CTAs.",
+  "signals": {
+    "keywords": [
+      "Kanzlei", "Rechtsanwalt", "Partner", "Sozietät", "Mandant",
+      "Beratung", "Expertise", "Fachanwalt", "Rechtsgebiet", "Vertretung",
+      "firm", "partner", "counsel", "advisory", "expertise",
+      "litigation", "transactions", "corporate-law", "tax-advisory", "audit"
+    ],
+    "industryKeywords": ["Rechtsanwalt", "Kanzlei", "Steuerberater", "Wirtschaftsprüfer", "Law Firm", "Legal", "Advisory", "Consulting"],
+    "audienceIndicators": ["Unternehmer", "Mandant", "C-Level", "Vorstand", "Mittelstand", "Family Office", "HNWI"],
+    "visualCues": ["dark navy or deep grey", "serif typography", "formal partner portraits", "minimal navigation", "lots of whitespace", "centered layouts"]
+  },
+  "visualRules": {
+    "colorPalette": {
+      "primaryRole": "expertise",
+      "primaryHueRange": ["navy", "slate", "black", "cool-neutral", "gold", "emerald"],
+      "forbiddenHues": ["neon", "pastel", "pink", "rose", "cyan", "lime", "orange"],
+      "maxVibrantColors": 0,
+      "contrastMinimum": "AAA",
+      "paletteStrategy": "high-contrast-bw"
+    },
+    "typography": {
+      "maxFontFamilies": 2,
+      "headingStyle": ["serif", "humanist", "slab-serif"],
+      "headingWeight": "medium",
+      "bodyStyle": ["serif", "humanist"],
+      "recommendedFonts": ["Canela", "Reckless", "Lyon Text", "Source Serif 4", "Frank Ruhl Libre", "Cormorant"],
+      "forbiddenStyles": ["display", "script", "handwritten", "geometric", "condensed"]
+    },
+    "spacing": {
+      "scale": 8,
+      "sectionGapMin": 96,
+      "sectionGapMax": 180,
+      "containerMaxWidth": 1200,
+      "density": "generous"
+    },
+    "imagery": {
+      "style": "formale Partner-Portraits (einheitlich fotografiert), Kanzlei-Architektur-Shots, Bücher/Akten als Stilleben — alle zurückhaltend inszeniert",
+      "forbidden": ["stock-handshake-photos", "gavels-clip-art", "scales-of-justice-clipart", "emoji", "cartoon-illustrations", "casual-team-photos"]
+    },
+    "radius": { "base": 2, "large": 4, "pill": 2 },
+    "elevation": "flat"
+  },
+  "layoutRules": {
+    "requiredSections": ["hero-positioning", "practice-areas", "partners-team", "credentials-rankings", "contact-with-standort", "footer-legal"],
+    "optionalSections": ["news-insights", "publications", "events", "languages", "press"],
+    "sectionOrder": "hero-positioning > practice-areas > partners-team > credentials-rankings > insights > contact > footer-legal",
+    "heroVariant": "minimal-centered",
+    "pricingVariant": "single-cta-no-pricing",
+    "socialProofPosition": "dedicated-section"
+  },
+  "contentRules": {
+    "headlineMaxChars": 80,
+    "headlineStyle": "statement",
+    "headlineRules": [
+      "Positionierung statt Werbung",
+      "Branchen-/Rechtsgebiets-Fokus konkret",
+      "Kein 'wir sind die Besten'-Sprech",
+      "Keine Ausrufezeichen",
+      "Formal-Sie in deutscher Copy"
+    ],
+    "subheadlineMaxChars": 220,
+    "ctaRules": {
+      "primaryPattern": "Formal ('Kontakt aufnehmen', 'Erstberatung anfragen', 'Request a consultation')",
+      "forbiddenPhrases": ["Jetzt starten", "Click Here", "Get Started", "Sign Up", "Los geht's"],
+      "allowMultiple": false,
+      "secondaryAllowed": true
+    },
+    "tonalityRules": [
+      "formal", "präzise", "diskret", "autoritativ",
+      "no-sales-language", "no-superlatives", "keine-du-form",
+      "zitate-von-rankings-statt-eigenlob"
+    ]
+  },
+  "trustElements": {
+    "required": ["rankings-zitate", "partner-lebenslauf-qualifikationen", "impressum-prominent", "standorte-liste"],
+    "recommended": ["presse-mentions", "fachpublikationen", "rechtsgebiet-zertifizierungen", "sprachen-liste"]
+  },
+  "componentWhitelist": [
+    "HeroAurora",
+    "MarqueeTrust",
+    "FAQAccordion",
+    "FooterPremium",
+    "ContactTerminal"
+  ],
+  "forbiddenPatterns": [
+    "animated-hero-elements",
+    "gradient-CTAs",
+    "emoji-anywhere",
+    "countdown-timers",
+    "chatbots",
+    "casual-language",
+    "stock-photos",
+    "price-tables",
+    "neon-accents",
+    "rounded-everything"
+  ],
+  "qualityBar": {
+    "accessibilityMin": "AAA",
+    "copyReadabilityTarget": "grade-12",
+    "loadPerformanceTarget": "LCP < 2.5s"
+  },
+  "strictness": {
+    "colors": "strict",
+    "typography": "strict",
+    "layout": "strict"
+  }
+}
