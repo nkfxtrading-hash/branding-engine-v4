@@ -1,0 +1,108 @@
+{
+  "id": "healthcare.trust",
+  "name": "Healthcare (Trust-focused)",
+  "tagline": "Kompetenz, Ruhe, Zugänglichkeit",
+  "description": "Praxen, Kliniken, medizinische Dienstleister. Zielgruppe sind Patienten, oft in einem verletzlichen Moment. Design MUSS Ruhe ausstrahlen, Zertifizierungen prominent zeigen und Hürden zur Kontaktaufnahme minimieren. Keine Sales-Pressure, kein Fancy-Design.",
+  "signals": {
+    "keywords": [
+      "Patient", "Behandlung", "Therapie", "Diagnose", "Prävention",
+      "Praxis", "Klinik", "Facharzt", "Sprechstunde", "Termin",
+      "Zertifizierung", "Approbation", "ISO", "Hygienestandard", "Erfahrung",
+      "treatment", "patient-care", "diagnosis", "preventive", "certified"
+    ],
+    "industryKeywords": ["Healthcare", "Medical", "Medizin", "Zahnmedizin", "Physiotherapie", "Psychologie", "Dermatologie", "Kardiologie"],
+    "audienceIndicators": ["Patient", "Angehöriger", "Senior", "Familie", "Betroffener"],
+    "visualCues": ["soft blue-green palette", "serif-or-humanist type", "doctor-patient photography", "lots of white", "clear appointment CTAs"]
+  },
+  "visualRules": {
+    "colorPalette": {
+      "primaryRole": "trust",
+      "primaryHueRange": ["blue", "teal", "green", "emerald", "sky", "cool-neutral"],
+      "forbiddenHues": ["neon", "red", "black", "fuchsia", "orange"],
+      "maxVibrantColors": 1,
+      "contrastMinimum": "AAA",
+      "paletteStrategy": "monochromatic-with-accent"
+    },
+    "typography": {
+      "maxFontFamilies": 2,
+      "headingStyle": ["humanist", "sans-serif", "serif"],
+      "headingWeight": "medium",
+      "bodyStyle": ["humanist", "sans-serif"],
+      "recommendedFonts": ["Source Sans 3", "Nunito", "Lora", "Merriweather", "Open Sans"],
+      "forbiddenStyles": ["display", "script", "handwritten", "condensed"]
+    },
+    "spacing": {
+      "scale": 8,
+      "sectionGapMin": 80,
+      "sectionGapMax": 140,
+      "containerMaxWidth": 1200,
+      "density": "balanced"
+    },
+    "imagery": {
+      "style": "authentische Praxis-Fotografie, echte Mitarbeiter (kein Stock), warme Arzt-Patient-Interaktionen, saubere Praxis-Innenräume",
+      "forbidden": ["stock-photo-smiling-doctors", "emoji", "cartoon-mascots", "medical-stock-clipart", "generic-stethoscope-shots"]
+    },
+    "radius": { "base": 8, "large": 16, "pill": 999 },
+    "elevation": "subtle-shadows"
+  },
+  "layoutRules": {
+    "requiredSections": ["hero", "trust-credentials", "services", "team", "appointment-cta", "location-hours", "footer-with-legal"],
+    "optionalSections": ["patient-testimonials", "faq", "emergency-info", "insurance-info", "news"],
+    "sectionOrder": "hero > trust-credentials > services > team > appointment-cta > location-hours > testimonials > faq > footer",
+    "heroVariant": "trust-first",
+    "pricingVariant": "single-cta-no-pricing",
+    "socialProofPosition": "below-hero"
+  },
+  "contentRules": {
+    "headlineMaxChars": 80,
+    "headlineStyle": "benefit-first",
+    "headlineRules": [
+      "Patient zuerst, Praxis danach",
+      "Keine medizinischen Versprechen ('heilen', 'garantiert')",
+      "Keine Marketing-Superlative",
+      "Zugängliche Sprache, keine Fachbegriffe ohne Erklärung"
+    ],
+    "subheadlineMaxChars": 180,
+    "ctaRules": {
+      "primaryPattern": "Konkrete Handlung ('Termin vereinbaren', 'Rückruf anfordern')",
+      "forbiddenPhrases": ["Jetzt kaufen", "Nur heute", "Limited Offer", "Deal", "Rabatt"],
+      "allowMultiple": true,
+      "secondaryAllowed": true
+    },
+    "tonalityRules": [
+      "empathetic", "calm", "professional", "clear",
+      "no-fearmongering", "no-sales-pressure", "inclusive-language"
+    ]
+  },
+  "trustElements": {
+    "required": ["approbation-zertifikat", "fachrichtung-explizit", "impressum-datenschutz-prominent", "standort-mit-karte", "telefon-oeffnungszeiten"],
+    "recommended": ["team-mit-qualifikationen", "patientenbewertungen-mit-quelle", "fachgesellschaft-mitgliedschaft", "kassenarzt-privatarzt-hinweis"]
+  },
+  "componentWhitelist": [
+    "HeroAurora",
+    "MarqueeTrust",
+    "FAQAccordion",
+    "ContactTerminal",
+    "FooterPremium"
+  ],
+  "forbiddenPatterns": [
+    "countdown-timers",
+    "popups",
+    "chatbots-aggressive",
+    "neon-colors",
+    "gradient-text",
+    "sales-language",
+    "urgency-manipulation",
+    "bold-red-CTAs"
+  ],
+  "qualityBar": {
+    "accessibilityMin": "AAA",
+    "copyReadabilityTarget": "grade-8",
+    "loadPerformanceTarget": "LCP < 2.5s"
+  },
+  "strictness": {
+    "colors": "strict",
+    "typography": "moderate",
+    "layout": "strict"
+  }
+}
