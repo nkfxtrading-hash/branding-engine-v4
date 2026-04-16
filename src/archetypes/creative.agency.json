@@ -1,0 +1,106 @@
+{
+  "id": "creative.agency",
+  "name": "Creative / Design Agency",
+  "tagline": "Mutig, kuratiert, portfolio-getrieben",
+  "description": "Design-, Branding-, Werbe- und Film-Agenturen. Ihr Design IST ihr Verkaufsargument. Dürfen experimenteller sein als jede andere Branche — aber das Portfolio steht im Mittelpunkt, nicht Marketing-Claims. Viel Whitespace, große Typo, kuratierte Case-Studies.",
+  "signals": {
+    "keywords": [
+      "studio", "agency", "creative", "portfolio", "case-study",
+      "award", "concept", "direction", "brand-identity", "campaign",
+      "visual-language", "craft", "editorial", "motion", "visual-system"
+    ],
+    "industryKeywords": ["Creative Agency", "Design Studio", "Branding Agency", "Werbeagentur", "Digital Agency", "Production Studio"],
+    "audienceIndicators": ["Marketing Director", "Brand Manager", "Founder", "Creative Decision-Maker", "CMO"],
+    "visualCues": ["oversized typography", "experimental layouts", "bold color combos", "portfolio grid", "case-study films", "editorial spacing"]
+  },
+  "visualRules": {
+    "colorPalette": {
+      "primaryRole": "energy",
+      "primaryHueRange": ["black", "warm-neutral", "orange", "violet", "emerald", "rose", "amber"],
+      "forbiddenHues": ["pastel"],
+      "maxVibrantColors": 2,
+      "contrastMinimum": "AA",
+      "paletteStrategy": "complementary-duo"
+    },
+    "typography": {
+      "maxFontFamilies": 3,
+      "headingStyle": ["display", "serif", "sans-serif", "geometric"],
+      "headingWeight": "bold",
+      "bodyStyle": ["sans-serif", "serif", "humanist"],
+      "recommendedFonts": ["ABC Favorit", "PP Neue Machina", "GT Sectra", "Söhne", "Neue Haas Grotesk", "Reckless"],
+      "forbiddenStyles": ["handwritten"]
+    },
+    "spacing": {
+      "scale": 8,
+      "sectionGapMin": 100,
+      "sectionGapMax": 200,
+      "containerMaxWidth": 1440,
+      "density": "spacious"
+    },
+    "imagery": {
+      "style": "eigene Case-Study-Shots mit hoher Art-Direktion, Behind-the-Scenes, Bewegtbild-Loops, großformatige Crops",
+      "forbidden": ["stock-photography", "generic-team-photos", "emoji", "clipart-illustrations"]
+    },
+    "radius": { "base": 4, "large": 8, "pill": 999 },
+    "elevation": "flat"
+  },
+  "layoutRules": {
+    "requiredSections": ["hero-statement", "selected-work", "about-approach", "clients-list", "contact"],
+    "optionalSections": ["awards", "services", "team", "journal-insights", "newsletter"],
+    "sectionOrder": "hero-statement > selected-work > about-approach > awards > clients-list > journal > contact > footer",
+    "heroVariant": "bold-statement",
+    "pricingVariant": "custom-quote",
+    "socialProofPosition": "dedicated-section"
+  },
+  "contentRules": {
+    "headlineMaxChars": 90,
+    "headlineStyle": "statement",
+    "headlineRules": [
+      "Haltung vor Feature",
+      "Konkret, nicht beliebig ('We design' ist zu schwach)",
+      "Kein Buzzword-Bingo",
+      "Darf eigenwillig sein — aber nicht prätentiös"
+    ],
+    "subheadlineMaxChars": 200,
+    "ctaRules": {
+      "primaryPattern": "Konversationell ('Let's talk', 'Start a project', 'Say hi')",
+      "forbiddenPhrases": ["Learn More", "Get Quote", "Click Here"],
+      "allowMultiple": false,
+      "secondaryAllowed": false
+    },
+    "tonalityRules": [
+      "opinionated", "crafted", "witty-not-clever",
+      "no-agency-speak", "avoid-we-are-passionate", "concrete-examples"
+    ]
+  },
+  "trustElements": {
+    "required": ["selected-work-case-studies", "client-logo-list"],
+    "recommended": ["awards-rail", "press-mentions", "team-page", "process-diagram"]
+  },
+  "componentWhitelist": [
+    "HeroAurora",
+    "BentoGridAnimated",
+    "MarqueeTrust",
+    "PricingAnimated",
+    "FooterPremium",
+    "ContactTerminal"
+  ],
+  "forbiddenPatterns": [
+    "generic-agency-cliche-copy",
+    "stock-photos",
+    "corporate-jargon",
+    "we-are-passionate-we-love-what-we-do",
+    "multiple-hero-CTAs",
+    "pricing-pages"
+  ],
+  "qualityBar": {
+    "accessibilityMin": "AA",
+    "copyReadabilityTarget": "grade-10",
+    "loadPerformanceTarget": "LCP < 3.0s"
+  },
+  "strictness": {
+    "colors": "loose",
+    "typography": "moderate",
+    "layout": "moderate"
+  }
+}
