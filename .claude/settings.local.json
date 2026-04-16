@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(npx vite:*)",
+      "Bash(npm run:*)",
+      "WebFetch(domain:github.com)",
+      "Read(//c/Users/chris/.claude/skills/get-shit-done/**)",
+      "Bash(npx get-shit-done-cc@latest)",
+      "Bash(wc -l \"/c/Users/chris/.gemini/antigravity/scratch/branding-engine/.planning\"/*.md \"/c/Users/chris/.gemini/antigravity/scratch/branding-engine/.planning\"/research/*.md)",
+      "Bash(sed -n '55,105p' src/components/ui/Sidebar.tsx)",
+      "Bash(sed -n '94,170p' src/services/gemini.ts)",
+      "mcp__mcp-registry__search_mcp_registry",
+      "Bash(cat)",
+      "Bash(chmod +x /tmp/make_scenario.sh)",
+      "Bash(/tmp/make_scenario.sh)",
+      "Bash(gh repo:*)",
+      "Bash(node_modules/.bin/tsc --noEmit)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Skill(update-config)",
+      "Skill(update-config:*)"
+    ]
+  }
+}

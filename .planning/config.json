@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "project": "branding-engine",
+  "workflow": {
+    "parallelism": "waves",
+    "autoCommit": true,
+    "verificationMode": "uat",
+    "researchPhase": true,
+    "codeReview": true
+  },
+  "team": {
+    "owner": "Chris",
+    "collaborators": [],
+    "internal": true
+  },
+  "preferences": {
+    "modelProfile": "balanced",
+    "detailedPlans": true,
+    "documentDriven": true
+  },
+  "timeline": {
+    "urgency": "asap",
+    "targetMVP": "1-2 weeks"
+  }
+}
